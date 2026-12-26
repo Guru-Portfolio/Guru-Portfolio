@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi there, I'm Guru 👋
 
-<!--
-**Guru-Portfolio/Guru-Portfolio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an **Azure Data Engineer** based in **Dubai, UAE**, focused on building scalable data pipelines, ETL workflows, and cloud data solutions.
 
-Here are some ideas to get you started:
+#### 🛠️ Tech Stack & Tools
+- **Cloud & Data Platforms:** Microsoft Azure (Azure Data Factory, Azure Databricks, ADLS Gen2, Synapse Analytics)
+- **Programming & Big Data:** Python, PySpark, SQL
+- **Data Warehousing & Modeling:** ETL/ELT Pipelines, Dimensional Modeling, Data Governance
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📂 What You'll Find Here
+- End-to-end data engineering pipelines and ETL projects
+- SQL optimization and data transformation scripts
+- Cloud architecture patterns and hands-on experiments
+
+📫 **Let's connect:** Open to Data Engineering opportunities in Dubai and across the UAE.
